@@ -129,6 +129,7 @@
 - [Batocera Documentation](https://wiki.batocera.org) - Official setup, configuration, and hardware guidance for Batocera.
 - [RetroBat vs Batocera (2026)](https://arcadesystems.co.uk/blog/post/retrobat-vs-batocera) - Comparison of the two popular emulation frontends and which hardware each suits.
 - [Best Emulator Frontend 2026](https://arcadesystems.co.uk/blog/post/best-emulator-frontend-2026) - Honest comparison of retro gaming frontends for different setups.
+- [RetroArch and libretro: one frontend, every console](https://www.grep.tips/articles/retroarch-libretro-one-frontend) - How libretro cores plug into one menu and one settings file, plus run-ahead and rollback netplay.
 - [D7VK brings Direct3D gaming to Linux](https://www.gamingonlinux.com/2026/04/d7vk-version-1-7-brings-even-more-retro-direct3d-gaming-to-linux/) - Covers translation layers that run older DirectX-era Windows games on Linux.
 - [RetroPie Documentation](https://retropie.org.uk/docs/) - Official setup and configuration guides for RetroPie on Raspberry Pi.
 - [RetroArch Documentation](https://docs.libretro.com) - Official docs covering cores, shaders, and configuration.
