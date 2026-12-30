@@ -133,6 +133,7 @@
 - [RetroPie Documentation](https://retropie.org.uk/docs/) - Official setup and configuration guides for RetroPie on Raspberry Pi.
 - [RetroArch Documentation](https://docs.libretro.com) - Official docs covering cores, shaders, and configuration.
 - [RetroRGB](https://www.retrorgb.com) - News and deep-dive articles on retro video output, scalers, and connecting retro consoles to modern displays.
+- [PixelPulse News: North American N64 Release List](https://pixelpulsenews.42web.io/n64-games-list/) - Sourced catalogue of all 286 North American Nintendo 64 releases, rebuilt from Nintendo of America's archived release data with a source and a check date on every row.
 
 ## Related Awesome Lists
 
